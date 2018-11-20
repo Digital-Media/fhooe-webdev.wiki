@@ -20,9 +20,9 @@
 * Installation is the same as above in section Install in README, but you need not install Vagrant
 * Virtual Machine is powered off
 * Start Virtual Box GUI 
-* Select hgb-phpdev-base_* Image, built by steps above
+* Select fhooe-webdev-base_* Image, built by steps above
 * Remove all shared folders added by vagrant
-* Clone hgb-phpdev-base_* Image to hgb-phpdev-standalone
+* Clone fhooe-webdev-base_* Image to fhooe-webdev-standalone
 * Remove all NAT Rules. Deactivate HostOnlyNetworkAdapter
 * Add two new NAT-Rules for access via http and https. 
 
@@ -34,7 +34,7 @@ https |      TCP |    leer |      443  |     leer |        443
 
 * Start image and change Redirect Rule in /etc/apache2/sites-enabled/000-default.conf to "Redirect permanent / https://localhost/"
 * Take a snapshot
-* Add content to a code-Folder in VitrualBox VMs/hgb-phpdev-standalone, 
+* Add content to a code-Folder in VitrualBox VMs/fhooe-webdev-standalone, 
 
 * Start Virtual Box GUI 
 * Go to Maschine -> Add and select the vbox file from the file system
