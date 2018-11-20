@@ -12,7 +12,7 @@
 * In ssh-Terminal: ``./ESCreateIndex.sh``
 * ``exit``
 * In Powershell: ``vagrant halt``
-* In Powershell: ``vagrant package --output hgb-phpdev.box``
+* In Powershell: ``vagrant package --output fhooe-webdev.box``
 * Upload the box to [vagrantcloud](https://app.vagrantup.com/fhooe/boxes/hgb-phpdev)
 
 # Building a Virtual Box Image, not using Vagrant to start
