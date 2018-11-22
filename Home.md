@@ -1,1 +1,1 @@
-Welcome to the fhooe-webdev wiki!
+For Details see Pages on the side bar
