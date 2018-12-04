@@ -1,3 +1,3 @@
 - [Download XAMPP](https://www.apachefriends.org/de/index.html)
-- [Download for Composer for Windows](https://getcomposer.org/download/)
+- [Download Composer for Windows](https://getcomposer.org/download/)
 - [Download Git for Windows](https://gitforwindows.org/)
