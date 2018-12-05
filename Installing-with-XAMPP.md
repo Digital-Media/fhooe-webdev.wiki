@@ -1,3 +1,5 @@
 - [Download XAMPP](https://www.apachefriends.org/de/index.html)
 - [Download Composer for Windows](https://getcomposer.org/download/)
 - [Download Git for Windows](https://gitforwindows.org/)
+- [Installing XDBUG](https://xdebug.org/wizard.php)
+- [XAMPP, XDEBUG + PHPStorm ](https://confluence.jetbrains.com/display/PhpStorm/Installing+and+Configuring+XAMPP+with+PhpStorm+IDE)
