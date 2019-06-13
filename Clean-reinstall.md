@@ -12,6 +12,6 @@
   * Delete ``/Users/\<username\>/.vagrant.d``
   * Delete ``/Users/\<username\>/Library/VirtualBox``
   * Delete the VM in ``/Users/\<username\>/VirtualBox VMs`` or use Virtual Box for this. Keep VMs you still need in this folder.
-  * Delete ``<path-to>/hgb-phpdev-base/.vagrant``
+  * Delete ``<path-to>/fhoee-webdev/.vagrant``
   * ``vagrant up``
 
