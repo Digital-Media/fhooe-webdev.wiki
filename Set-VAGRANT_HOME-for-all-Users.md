@@ -1,0 +1,1 @@
+setx VAGRANT_HOME "X:/your/path" /M
